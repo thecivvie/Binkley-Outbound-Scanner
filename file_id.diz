@@ -1,0 +1,9 @@
+BSO Outbound Reporter v1.0
+Scans Fidonet-style BSO outbound
+directories and reports queued
+outbound traffic by destination.
+Supports zone folders, summaries,
+and case-insensitive PKT handling.
+
+(c) 2026 Sean Rima & Murphy
+MIT Licensed
